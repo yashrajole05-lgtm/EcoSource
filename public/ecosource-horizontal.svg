@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 120" fill="none">
+  <path d="M60 12C60 12 87 38 87 62C87 77.5 74.8 89 60 89C45.2 89 33 77.5 33 62C33 38 60 12 60 12Z" fill="#1E8449"/>
+  <path d="M36 74C41 56 54 43 68 33C56 46 47 60 44 79C41 78 38.5 76.5 36 74Z" fill="#0D3B2E"/>
+  <path d="M67 51C67 51 80 61.5 80 73C80 80.5 74.2 86.5 67 86.5C59.8 86.5 54 80.5 54 73C54 67.5 57.5 62 60.5 59C60.5 63.5 63.2 66 63.2 66C63.2 66 64 57 67 51Z" fill="#FFFFFF"/>
+  <path d="M67 54.5C67 54.5 77.5 63.5 77.5 73C77.5 79.2 72.8 84 67 84C61.2 84 56.5 79.2 56.5 73C56.5 68.5 59.3 64 61.5 61.5C61.5 65.5 63.8 67.8 63.8 67.8C63.8 67.8 64.5 59.5 67 54.5Z" fill="#F5A623"/>
+  <path d="M67.2 67.5C67.2 67.5 72.5 72 72.5 76.8C72.5 80 70.1 82.4 67.2 82.4C64.3 82.4 61.9 80 61.9 76.8C61.9 73.5 64.6 70.2 67.2 67.5Z" fill="#FFF7E6"/>
+  <path d="M23 59L14 71H20.5C23.5 92 40.5 106 61.5 106C78.5 106 93 96 99.5 81.5C101.8 76.3 102.8 70.6 102.5 65H93.2C93.5 70 92.5 74.8 90.4 79.2C85 90.4 74 97.2 61.5 97.2C45.3 97.2 31.8 85.8 29.3 71H36L23 59Z" fill="#0D3B2E"/>
+  <path d="M97 61L106 49H99.5C96.8 34.5 87.5 22.8 75 17.5L71.5 25.6C81.2 29.9 88.5 38.7 90.8 49H84L97 61Z" fill="#0D3B2E"/>
+  <text x="126" y="66" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="44" font-weight="800" letter-spacing="-0.8">
+    <tspan fill="#1E8449">Eco</tspan><tspan fill="#0D3B2E">Source</tspan>
+  </text>
+  <text x="128" y="92" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="14.5" font-weight="600" letter-spacing="0.2" fill="#364C45">
+    Green Energy Exchange Platform
+  </text>
+</svg>

@@ -1,0 +1,164 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-sage-50 text-ink-900 font-sans antialiased;
+  }
+  h1, h2, h3, h4, h5 {
+    @apply font-display tracking-tight;
+    line-height: 1.15;
+  }
+  * {
+    @apply border-sage-200;
+  }
+}
+
+@layer components {
+  .skeleton {
+    @apply rounded-md bg-sage-100 relative overflow-hidden;
+    background-image: linear-gradient(90deg, #EEEBE3 0px, #F6F4EE 40px, #EEEBE3 80px);
+    background-size: 1000px 100%;
+    @apply animate-shimmer;
+  }
+  .scrollbar-thin::-webkit-scrollbar {
+    height: 6px;
+    width: 6px;
+  }
+  .scrollbar-thin::-webkit-scrollbar-thumb {
+    @apply bg-sage-300 rounded-full;
+  }
+  .scrollbar-thin::-webkit-scrollbar-track {
+    @apply bg-transparent;
+  }
+  .table-row-hover:hover {
+    @apply bg-sage-50/70;
+  }
+  .focus-ring {
+    @apply focus:outline-none focus-visible:ring-2 focus-visible:ring-forest-500 focus-visible:ring-offset-1 focus-visible:ring-offset-white;
+  }
+  .nav-link {
+    @apply flex items-center gap-3 px-3 py-2 rounded-lg text-sm font-medium text-ink-500 transition-colors duration-150 hover:text-ink-900 hover:bg-sage-100;
+  }
+  .nav-link-active {
+    @apply text-forest-700 bg-forest-50;
+  }
+  .glass {
+    @apply bg-white/75 backdrop-blur-md border border-white/60;
+  }
+  .reveal {
+    opacity: 0;
+    transform: translateY(18px);
+    transition: opacity 0.7s ease, transform 0.7s ease;
+  }
+  .reveal.is-visible {
+    opacity: 1;
+    transform: none;
+  }
+  .product-card {
+    @apply overflow-hidden rounded-2xl border border-sage-200 bg-white shadow-soft transition-all duration-300;
+  }
+  .product-card:hover {
+    @apply shadow-lift -translate-y-1 border-forest-200;
+  }
+
+  /* CCTech-inspired architectural surfaces & blueprint patterns */
+  .bg-blueprint-iso {
+    background-color: #091f1a;
+    background-image:
+      radial-gradient(circle at 75% 35%, rgba(47, 138, 104, 0.24), transparent 52%),
+      radial-gradient(circle at 18% 82%, rgba(231, 120, 23, 0.14), transparent 46%),
+      linear-gradient(30deg, rgba(255, 255, 255, 0.035) 1px, transparent 1px),
+      linear-gradient(150deg, rgba(255, 255, 255, 0.035) 1px, transparent 1px);
+    background-size: 100% 100%, 100% 100%, 48px 28px, 48px 28px;
+  }
+
+  .bg-aurora-dark {
+    background-color: #081c17;
+    background-image:
+      radial-gradient(circle at 82% 24%, rgba(42, 157, 143, 0.2), transparent 48%),
+      radial-gradient(circle at 15% 80%, rgba(231, 120, 23, 0.12), transparent 45%);
+  }
+
+  .sec-light {
+    @apply bg-white border-b border-sage-200/80;
+  }
+
+  .sec-tint {
+    background-color: #f1f6f4;
+    @apply border-b border-sage-200/80;
+  }
+
+  .sp-card {
+    @apply rounded-2xl border border-sage-200/90 bg-white p-6 shadow-soft transition-all duration-300;
+  }
+  .sp-card:hover {
+    @apply -translate-y-1 border-forest-300 shadow-card;
+  }
+}
+
+/* Animated lifecycle dial pulses */
+@keyframes bn-travel {
+  0% { stroke-dashoffset: 100; }
+  100% { stroke-dashoffset: 0; }
+}
+
+@keyframes bn-pulse {
+  0%, 100% { transform: scale(1); opacity: 0.7; }
+  50% { transform: scale(1.22); opacity: 1; }
+}
+
+.bn-signal {
+  fill: none;
+  stroke: #E77817;
+  stroke-width: 4.5;
+  stroke-linecap: round;
+  stroke-dasharray: 10 90;
+  animation: bn-travel 3.8s linear infinite;
+}
+
+.bn-return {
+  fill: none;
+  stroke: #7FD3C8;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-dasharray: 6 94;
+  opacity: 0.75;
+  animation: bn-travel 4.2s linear infinite;
+}
+
+.bn-journey {
+  fill: none;
+  stroke: #E77817;
+  stroke-width: 4.5;
+  stroke-linecap: round;
+  stroke-dasharray: 2.2 97.8;
+  animation: bn-travel 14s linear infinite;
+}
+
+.bn-node {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: bn-pulse 6s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .reveal, .product-card, .animate-fade-in, .animate-slide-up, .animate-float, .animate-pulse-soft {
+    animation: none !important;
+    transition: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+  .bn-signal, .bn-return, .bn-journey, .bn-node {
+    animation: none !important;
+  }
+}
